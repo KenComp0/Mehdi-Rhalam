@@ -46,7 +46,7 @@ export default function Navbar() {
         }`}
       >
         <div className="text-xl font-medium tracking-tight z-50 text-text-primary">
-          L'AID DAHOU
+          MEHDI RHALAM
         </div>
 
         <div className="flex items-center gap-4">

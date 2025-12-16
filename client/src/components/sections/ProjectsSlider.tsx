@@ -20,7 +20,7 @@ export default function ProjectsSlider() {
           className="flex gap-8 w-max"
         >
           {CONFIG.projects.map((project, i) => {
-            const projectKey = project.id === 1 ? 'maintenance' : project.id === 2 ? 'instrumentation' : 'production';
+            const projectKey = project.id === 1 ? 'marketing' : project.id === 2 ? 'design' : 'media';
             return (
               <div 
                 key={project.id}

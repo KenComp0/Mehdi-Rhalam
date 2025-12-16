@@ -24,16 +24,26 @@ function ExperienceItem({ job }: { job: any }) {
   const { t } = useTranslation();
   
   // Get translation key based on company name
-  const getCompanyKey = (company: string) => {
-    if (company.toLowerCase().includes("food") || company.toLowerCase().includes("manufacturing")) return "food";
-    if (company.toLowerCase().includes("université") || company.toLowerCase().includes("university") || company.toLowerCase().includes("hassiba")) return "university";
-    if (company.toLowerCase().includes("plastafric")) return "plastafric";
-    if (company.toLowerCase().includes("teloise")) return "teloise";
-    if (company.toLowerCase().includes("fab")) return "fab";
+  const getCompanyKey = (company: string, role: string) => {
+    if (company.toLowerCase().includes("kwiz")) return "kwiz";
+    if (company.toLowerCase().includes("joulia")) {
+      if (role.toLowerCase().includes("social") || role.toLowerCase().includes("réseaux")) return "jouliasocial";
+      return "joulia";
+    }
+    if (company.toLowerCase().includes("freelance") || company.toLowerCase().includes("freelance")) {
+      if (role.toLowerCase().includes("graphic") || role.toLowerCase().includes("design") || role.toLowerCase().includes("graphique")) return "freelancedesign";
+      if (role.toLowerCase().includes("copy") || role.toLowerCase().includes("rédacteur")) return "freelancecopy";
+    }
+    if (company.toLowerCase().includes("euro") || company.toLowerCase().includes("africaine")) return "euro";
+    if (company.toLowerCase().includes("eye")) {
+      if (role.toLowerCase().includes("accountant") || role.toLowerCase().includes("comptable")) return "eyeaccountant";
+      return "eye";
+    }
+    if (company.toLowerCase().includes("bmci") || company.toLowerCase().includes("bnp")) return "bmci";
     return "";
   };
   
-  const companyKey = getCompanyKey(job.company);
+  const companyKey = getCompanyKey(job.company, job.role);
   const translatedDescription = companyKey ? t(`experience.${companyKey}.description`) : job.description;
   const translatedRole = companyKey ? t(`experience.${companyKey}.role`) : job.role;
 

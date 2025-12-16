@@ -68,10 +68,10 @@ export default function EditorialSlider() {
                   >
                     <span className="text-sm font-mono text-accent mb-4 block">0{currentIndex + 1} / 0{slides.length}</span>
                     <h3 className="text-3xl md:text-5xl font-medium mb-2 text-text-primary">
-                      {t(`editorial.${slides[currentIndex].id === 1 ? 'maintenance' : slides[currentIndex].id === 2 ? 'instrumentation' : 'production'}.title`)}
+                      {t(`editorial.${slides[currentIndex].id === 1 ? 'marketing' : slides[currentIndex].id === 2 ? 'design' : 'media'}.title`)}
                     </h3>
                     <p className="text-text-secondary max-w-xl text-lg">
-                      {t(`editorial.${slides[currentIndex].id === 1 ? 'maintenance' : slides[currentIndex].id === 2 ? 'instrumentation' : 'production'}.description`)}
+                      {t(`editorial.${slides[currentIndex].id === 1 ? 'marketing' : slides[currentIndex].id === 2 ? 'design' : 'media'}.description`)}
                     </p>
                   </motion.div>
                 </div>

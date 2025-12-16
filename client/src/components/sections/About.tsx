@@ -25,15 +25,15 @@ export default function About() {
           {CONFIG.skills.map((skill, i) => {
             const skillKey = skill.toLowerCase().replace(/[^a-z0-9]/g, '');
             const translationKey = 
-              skillKey.includes('maintenance') ? 'maintenance' :
-              skillKey.includes('electricity') || skillKey.includes('electrique') ? 'electricity' :
-              skillKey.includes('instrumentation') ? 'instrumentation' :
-              skillKey.includes('electromechanical') || skillKey.includes('electromecanique') ? 'electromechanical' :
-              skillKey.includes('office') ? 'office' :
-              skillKey.includes('customer') || skillKey.includes('client') ? 'customer' :
-              skillKey.includes('excel') ? 'excel' :
-              skillKey.includes('installation') ? 'installation' :
-              skillKey.includes('planning') || skillKey.includes('planification') ? 'planning' : '';
+              skillKey.includes('marketing') || skillKey.includes('digital') ? 'marketing' :
+              skillKey.includes('design') || skillKey.includes('graphique') ? 'design' :
+              skillKey.includes('media') || skillKey.includes('média') ? 'media' :
+              skillKey.includes('social') || skillKey.includes('réseaux') ? 'social' :
+              skillKey.includes('nft') ? 'nft' :
+              skillKey.includes('seo') ? 'seo' :
+              skillKey.includes('ads') || skillKey.includes('google') ? 'ads' :
+              skillKey.includes('copy') || skillKey.includes('rédaction') ? 'copywriting' :
+              skillKey.includes('brand') || skillKey.includes('marque') ? 'branding' : '';
             return (
               <span key={i} className="px-4 py-2 border border-white/10 rounded-full text-sm text-text-tertiary hover:border-accent hover:text-accent transition-colors cursor-default">
                 {translationKey ? t(`skills.${translationKey}`) : skill}
